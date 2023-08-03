@@ -20,4 +20,7 @@ This endpoint allows you to delete contact from your account.
 }
 ```
 
+### Important
+
+All queued mails associated to the contact will also be deleted.
 
