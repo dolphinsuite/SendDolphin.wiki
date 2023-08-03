@@ -2,4 +2,11 @@ To authenticate, add an `Authorization` header to your API request that contains
 
 ## Example Header
 
-`curl -X "POST" "https://senddolphin.com/restful/api/v3/contact" -H "Authorization: Bearer Your.API.Key-HERE" -H "Content-Type: application/json"`
+```bash
+curl \
+  -H "Authorization: Bearer Your.API.Key-HERE" \
+  -H 'Content-Type: application/json' \
+  -X POST \
+  -d '{"email": "example@domian.com"}' \
+  https://senddolphin.com/restful/api/v3/contact
+```
