@@ -13,7 +13,7 @@ Contact lists can be found or create [here](https://senddolphin.com/my/send-mail
     "email": "example@domain.com",
     "list_ids":{
         "12345678": 1,
-        "23456789": 0
+        "23456789": 1
     }
 }
 ```
@@ -22,7 +22,7 @@ Explanation:
 ```
 "list_ids":{
     "12345678": 1, # Adding the contact to list "12345678"
-    "23456789": 0  # And removing the contact from list "12345678"
+    "23456789": 0  # Removing the contact from list "12345678"
 }
 ```
 
